@@ -1,0 +1,63 @@
+/* 1. O FUNDO DO SITE */
+body {
+    background-color: #fafafa; /* Um fundo quase branco para ficar limpo */
+    font-family: Arial, sans-serif; /* Muda a letra padrão do navegador */
+}
+
+/* 2. O TOPO DO SITE (VERDE) */
+header {
+    background-color: #006b2b; /* Verde da seleção */
+    color: white;              /* Cor do texto */
+    padding: 20px;             /* Espaço interno para o texto não sufocar */
+    text-align: center;        /* Centraliza tudo no meio da tela */
+}
+
+/* Os links do menu lá de cima */
+nav a {
+    color: white;              /* Deixa os links brancos */
+    margin: 0 15px;            /* Dá um espaço entre um link e outro */
+}
+
+/* 3. AS CAIXAS DO SITE (SEÇÕES) */
+section {
+    background-color: white;   /* Caixa branca para destacar o texto */
+    margin: 20px;              /* Espaço do lado de fora da caixa */
+    padding: 20px;             /* Espaço do lado de dentro da caixa */
+    border: 1px solid #ccc;    /* Uma bordinha cinza bem simples */
+}
+
+
+h2 {
+    color: #002776;            
+}
+
+
+.jogador-card {
+    border: 2px solid #ffdf00; 
+    padding: 10px;
+    margin: 10px;
+    width: 150px;              
+    display: inline-block;     /* Alinha um card do lado do outro */
+    vertical-align: top;
+    text-align: center;
+}
+
+
+.jogador-card img {
+    width: 100%;               /* Faz a foto caber direitinho no card */
+}
+
+
+table, th, td {
+    border: 1px solid black;   
+    border-collapse: collapse; 
+    padding: 10px;
+}
+
+
+.btn-enviar {
+    background-color: #002776; 
+    color: white;              
+    padding: 10px 20px;        
+    border: none;              
+}
