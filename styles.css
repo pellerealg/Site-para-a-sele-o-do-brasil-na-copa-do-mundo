@@ -1,63 +1,79 @@
 /* 1. O FUNDO DO SITE */
 body {
-    background-color: #fafafa; /* Um fundo quase branco para ficar limpo */
-    font-family: Arial, sans-serif; /* Muda a letra padrão do navegador */
+    background-color: #fafafa;
+    font-family: Arial, sans-serif;
 }
 
-/* 2. O TOPO DO SITE (VERDE) */
+/* 2. O TOPO DO SITE */
 header {
-    background-color: #006b2b; /* Verde da seleção */
-    color: white;              /* Cor do texto */
-    padding: 20px;             /* Espaço interno para o texto não sufocar */
-    text-align: center;        /* Centraliza tudo no meio da tela */
+    background-color: #006b2b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+
+    /* Flexbox obrigatório */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-/* Os links do menu lá de cima */
+/* Links do menu */
 nav a {
-    color: white;              /* Deixa os links brancos */
-    margin: 0 15px;            /* Dá um espaço entre um link e outro */
+    color: white;
+    margin: 0 15px;
 }
 
-/* 3. AS CAIXAS DO SITE (SEÇÕES) */
+/* 3. AS CAIXAS DO SITE */
 section {
-    background-color: white;   /* Caixa branca para destacar o texto */
-    margin: 20px;              /* Espaço do lado de fora da caixa */
-    padding: 20px;             /* Espaço do lado de dentro da caixa */
-    border: 1px solid #ccc;    /* Uma bordinha cinza bem simples */
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #ccc;
 }
-
 
 h2 {
-    color: #002776;            
+    color: #002776;
 }
 
+/* Cards dos jogadores */
+.jogadores {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
 
 .jogador-card {
-    border: 2px solid #ffdf00; 
+    border: 2px solid #ffdf00;
     padding: 10px;
     margin: 10px;
-    width: 150px;              
-    display: inline-block;     /* Alinha um card do lado do outro */
-    vertical-align: top;
+    width: 150px;
     text-align: center;
 }
 
-
 .jogador-card img {
-    width: 100%;               /* Faz a foto caber direitinho no card */
+    width: 100%;
 }
 
+/* Tabela */
+table {
+    border-collapse: collapse;
+}
 
 table, th, td {
-    border: 1px solid black;   
-    border-collapse: collapse; 
+    border: 1px solid black;
     padding: 10px;
 }
 
-
+/* Botão */
 .btn-enviar {
-    background-color: #002776; 
-    color: white;              
-    padding: 10px 20px;        
-    border: none;              
+    background-color: #002776;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Efeito ao passar o mouse */
+.btn-enviar:hover {
+    background-color: #006b2b;
 }
